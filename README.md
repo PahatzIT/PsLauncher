@@ -1,4 +1,3 @@
-
 # PsLauncher
 
 **Silent PowerShell Script Launcher (No CLI)**
@@ -136,3 +135,12 @@ PsLauncher can be used in:
 - PowerShell-based system configuration
 - Windows maintenance tasks
 - Automated installation and update workflows
+
+## License
+
+PsLauncher is proprietary software owned by PahatzIT.
+
+All rights reserved. Unauthorized redistribution, modification,
+or commercial distribution is prohibited.
+
+See the [LICENSE](LICENSE) file for details.
