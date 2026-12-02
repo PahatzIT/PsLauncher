@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <AssemblyTitle>PsLauncher</AssemblyTitle>
+    <Product>PsLauncher</Product> 
+    <Company>PahatzIT</Company> 
+    <Authors>Nico Pahatz</Authors>
+
+    <Version>26.12.0</Version> 
+    <AssemblyVersion>26.12.0.0</AssemblyVersion> 
+    <FileVersion>26.12.0.0</FileVersion>
+
+    <Description>PsLauncher</Description>
+    <Copyright>Nico Pahatz @ PahatzIT</Copyright>
+    <ApplicationIcon>PsLauncher.ico</ApplicationIcon>
+
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+  </PropertyGroup>
+
+</Project>
